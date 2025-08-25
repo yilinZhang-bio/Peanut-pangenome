@@ -44,5 +44,13 @@ Codes for graph-based genome construction.
 -
 Codes for GWAS analysis.
 
+Citation
+-
+Contacts
+-
+yilinzhang@stu.pku.edu.cn (Yilin Zhang)
+-
+
+
 
 
